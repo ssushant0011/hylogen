@@ -24,8 +24,8 @@
     "script-loader": "^0.7.0",
     "soundcloud-audio": "https://github.com/alexandre-abrioux/soundcloud-audio.js.git#oauth",
     "webpack": "^2.6.1",
-    "webpack-dev-middleware": "^1.6.1",
-    "webpack-dev-server": "^1.14.1",
+    "webpack-dev-middleware": "^5.3.4",
+    "webpack-dev-server": "^5.2.1",
     "webpack-glsl-loader": "^1.0.1",
     "webpack-hot-middleware": "^2.10.0"
   },
